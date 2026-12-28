@@ -1,44 +1,71 @@
-<!-- 1. Animated Wave Banner -->
+<!-- 1. Emerald-to-Gold Geometric Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00695c,100:00e676&height=220&section=header&text=Tanishk%20Verma&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Science%20%7C%20ML%20%7C%20Full-Stack%20Developer&descAlignY=58&descSize=18" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=shark&color=0:047857,50:10b981,100:d97706&height=200&section=header&text=Tanishk%20Verma&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=B.Tech%20CSE%20(3rd%20Year)%20%7C%20Data%20Scientist%20%26%20Full-Stack%20Developer%20%7C%20IoT%20Builder&descAlignY=60&descSize=16" width="100%" />
 </p>
 
-<!-- 2. Animated Typing Subtitle -->
+<!-- 2. Info & Social Badges -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00E676&center=true&vCenter=true&width=600&lines=Bridging+smart+hardware+and+intelligent+software;Data+Science+%26+Machine+Learning+Enthusiast;Building+Full-Stack+Apps+%26+IoT+Systems" alt="Typing SVG" />
+  <img src="https://img.shields.io/badge/Jaipur%2C%20India-161b22?style=flat-square&logo=googlemaps&logoColor=10b981" />
+  <img src="https://img.shields.io/badge/3rd%20Place%20Projectathon-161b22?style=flat-square&logo=trophy&logoColor=f59e0b" />
+  <img src="https://img.shields.io/badge/NPTEL%20DSA%20Certified-161b22?style=flat-square&logo=googlescholar&logoColor=10b981" />
 </p>
 
-<!-- 3. Social & Profile Badges -->
 <p align="center">
   <a href="https://www.linkedin.com/in/tanishk-verma-632">
-    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=0A66C2" />
   </a>
   <a href="mailto:tanishk.99s99@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-TANISHK.99S99%40GMAIL.COM-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=10b981" />
   </a>
-  <img src="https://img.shields.io/github/followers/tanishk1199?style=for-the-badge&color=00695c&labelColor=161b22&logo=github" />
+  <img src="https://img.shields.io/github/followers/tanishk1199?style=for-the-badge&color=f59e0b&labelColor=161b22&logo=github" />
 </p>
 
 ---
 
-### 👋 `ABOUT ME`
-
-<!-- 4. Side-by-Side Bio + Rotating Green Globe -->
+<!-- 3. 3-Column Bento Focus Grid -->
 <table>
   <tr>
-    <td width="58%">
-      <h3>Hey, I'm Tanishk Verma</h3>
-      <p><b>B.Tech CSE (3rd Year) | Aspiring Data Scientist & Full-Stack Developer</b></p>
-      <p>Bridging smart hardware and intelligent software through practical, data-driven solutions.</p>
+    <td width="33%" valign="top">
+      <h3>📊 Data Science & ML</h3>
       <ul>
-        <li>🎓 B.Tech CSE at <b>Arya College of Engineering & IT, Jaipur</b></li>
-        <li>💻 Focused on <code>Data Science</code> <code>Machine Learning</code> <code>Full-Stack</code></li>
-        <li>🛠️ Building with <code>Python</code> <code>Java</code> <code>SQL</code> <code>Flutter</code> <code>FastAPI</code> <code>Supabase</code> <code>ESP32 IoT</code></li>
-        <li>🏆 <b>3rd Position</b> – 10-Hour Projectathon | <b>NPTEL (IIT Kanpur)</b> DSA Certified</li>
+        <li><code>Python</code> <code>Pandas</code> <code>NumPy</code> <code>Scikit-Learn</code></li>
+        <li>Exploratory Data Analysis & Predictive Modeling</li>
+        <li>SQL, Data Pipelines & Statistical Analytics</li>
       </ul>
     </td>
-    <td width="42%" align="center">
-      <img src="https://raw.githubusercontent.com/tanishk1199/tanishk1199/main/globe.svg?v=3" width="320" alt="Rotating Green Globe - Tanishk Verma" />
+    <td width="33%" valign="top">
+      <h3>💻 Full-Stack Dev</h3>
+      <ul>
+        <li><code>Java</code> <code>Spring Boot</code> <code>FastAPI</code> <code>Supabase</code></li>
+        <li><code>Flutter</code> <code>React</code> Web & Mobile Apps</li>
+        <li>Built <b>Snap Inspect</b> & <b>AI Student Attendance App</b></li>
+      </ul>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🔌 Hardware & IoT</h3>
+      <ul>
+        <li><code>ESP32</code> <code>ESP8266</code> <code>Arduino IDE</code> <code>Blynk</code></li>
+        <li>Smart Home Automation & Embedded Systems</li>
+        <li><b>3rd Position</b> – 10-Hour Projectathon</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+<br />
+
+<!-- 4. Bottom 2-Column Row: Rotating Globe + Live GitHub Stats -->
+<table>
+  <tr>
+    <td width="45%" align="center" valign="middle">
+      <h4>🌐 Global Network & IoT</h4>
+      <img src="https://raw.githubusercontent.com/tanishk1199/tanishk1199/main/globe.svg?v=4" width="280" alt="Rotating Green Globe" />
+    </td>
+    <td width="55%" align="center" valign="middle">
+      <h4>📈 Tanishk's GitHub Stats</h4>
+      <img src="https://github-readme-stats.vercel.app/api?username=tanishk1199&show_icons=true&bg_color=0d1117&title_color=10b981&icon_color=f59e0b&text_color=e6edf3&border_color=30363d&hide_border=false" width="100%" />
+      <br />
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tanishk1199&layout=compact&bg_color=0d1117&title_color=10b981&text_color=e6edf3&border_color=30363d&hide_border=false" width="100%" />
     </td>
   </tr>
 </table>
