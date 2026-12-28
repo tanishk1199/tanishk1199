@@ -1,6 +1,21 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00695c,100:00e676&height=220&section=header&text=Tanishk%20Verma&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Science%20%7C%20ML%20%7C%20Full-Stack%20Developer&descAlignY=58&descSize=18" width="100%" />
-</p>
+<table>
+  <tr>
+    <td width="58%">
+      <h3>Hi, I'm Tanishk Verma 👋</h3>
+      <p><b>B.Tech CSE (3rd Year) | Aspiring Data Scientist & Full-Stack Developer</b></p>
+      <p>Bridging smart hardware and intelligent software through practical, data-driven solutions.</p>
+      <ul>
+        <li>🎓 B.Tech CSE at <b>Arya College of Engineering & IT</b></li>
+        <li>💻 Focused on <code>Data Science</code> <code>Machine Learning</code> <code>Full-Stack</code></li>
+        <li>🛠️ Building with <code>Python</code> <code>Java</code> <code>SQL</code> <code>Flutter</code> <code>IoT</code></li>
+        <li>🏆 <b>3rd Position</b> – 10-Hour Projectathon | <b>NPTEL (IIT Kanpur)</b> DSA Certified</li>
+      </ul>
+    </td>
+    <td width="42%" align="center">
+      <img src="./globe.svg" width="320" alt="Rotating Green Globe - Tanishk Verma" />
+    </td>
+  </tr>
+</table>
 # Hi, I'm Tanishk Verma 👋
 
 **B.Tech CSE (3rd Year) | Aspiring Data Scientist & Full-Stack Developer**  
