@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00695c,100:00e676&height=220&section=header&text=Tanishk%20Verma&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Science%20%7C%20ML%20%7C%20Full-Stack%20Developer&descAlignY=58&descSize=18" width="100%" />
+</p>
 # Hi, I'm Tanishk Verma 👋
 
 **B.Tech CSE (3rd Year) | Aspiring Data Scientist & Full-Stack Developer**  
