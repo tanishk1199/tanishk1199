@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260">
+  <defs>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#f59e0b" />
+    </linearGradient>
+    <linearGradient id="chartGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#fbbf24" />
+    </linearGradient>
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- CARD 1: Data Science & ML -->
+  <g transform="translate(4, 6)">
+    <rect width="380" height="248" rx="16" fill="#11161d" stroke="url(#borderGrad)" stroke-width="2" />
+    <!-- Atom Icon -->
+    <g transform="translate(36, 42)" stroke="#fbbf24" stroke-width="1.6" fill="none" filter="url(#softGlow)">
+      <ellipse rx="14" ry="6" transform="rotate(0)" />
+      <ellipse rx="14" ry="6" transform="rotate(60)" />
+      <ellipse rx="14" ry="6" transform="rotate(120)" />
+      <circle r="2.5" fill="#10b981" stroke="none" />
+    </g>
+    <text x="64" y="49" font-family="'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">Data Science &amp; ML</text>
+
+    <g font-family="'Segoe UI', Arial, sans-serif" font-size="14.5" fill="#cbd5e1">
+      <text x="24" y="96">•  Python, Pandas, NumPy, Scikit-Learn</text>
+      <text x="24" y="128">•  Exploratory Data Analysis &amp; Predictive</text>
+      <text x="38" y="148">Modeling</text>
+      <text x="24" y="182">•  SQL, Data Pipelines &amp;</text>
+      <text x="38" y="202">Statistical Analytics</text>
+    </g>
+
+    <!-- Mini Trend Chart Illustration -->
+    <g transform="translate(260, 165)">
+      <line x1="0" y1="62" x2="98" y2="62" stroke="#334155" stroke-width="1.5" />
+      <line x1="0" y1="62" x2="0" y2="6" stroke="#334155" stroke-width="1.5" />
+      <path d="M 6,54 L 26,38 L 44,46 L 68,22 L 90,10" fill="none" stroke="url(#chartGrad)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" filter="url(#softGlow)" />
+      <polygon points="90,10 81,10 89,19" fill="#fbbf24" />
+    </g>
+  </g>
+
+  <!-- CARD 2: Full-Stack Dev -->
+  <g transform="translate(410, 6)">
+    <rect width="380" height="248" rx="16" fill="#11161d" stroke="url(#borderGrad)" stroke-width="2" />
+    <!-- Code Icon -->
+    <text x="24" y="50" font-family="'Courier New', monospace" font-size="24" font-weight="800" fill="#10b981" filter="url(#softGlow)">&lt;/&gt;</text>
+    <text x="74" y="49" font-family="'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">Full-Stack Dev</text>
+
+    <g font-family="'Segoe UI', Arial, sans-serif" font-size="14.5" fill="#cbd5e1">
+      <text x="24" y="96">•  Java, Spring Boot, FastAPI, Supabase</text>
+      <text x="24" y="128">•  Flutter, React, Web &amp; Mobile</text>
+      <text x="38" y="148">Development</text>
+      <text x="24" y="182">•  Snap Inspect &amp; AI Student</text>
+      <text x="38" y="202">Attendance Apps</text>
+    </g>
+
+    <!-- Mini Code Window Illustration -->
+    <g transform="translate(262, 168)">
+      <rect width="96" height="62" rx="8" fill="#0d1117" stroke="#10b981" stroke-opacity="0.6" stroke-width="1.5" filter="url(#softGlow)" />
+      <circle cx="12" cy="11" r="2.5" fill="#ef4444" />
+      <circle cx="21" cy="11" r="2.5" fill="#f59e0b" />
+      <circle cx="30" cy="11" r="2.5" fill="#10b981" />
+      <line x1="12" y1="26" x2="54" y2="26" stroke="#10b981" stroke-width="2.5" stroke-linecap="round" />
+      <line x1="20" y1="36" x2="78" y2="36" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round" />
+      <line x1="20" y1="46" x2="64" y2="46" stroke="#fbbf24" stroke-width="2.5" stroke-linecap="round" />
+      <line x1="12" y1="54" x2="40" y2="54" stroke="#64748b" stroke-width="2.5" stroke-linecap="round" />
+    </g>
+  </g>
+
+  <!-- CARD 3: Hardware & IoT -->
+  <g transform="translate(816, 6)">
+    <rect width="380" height="248" rx="16" fill="#11161d" stroke="url(#borderGrad)" stroke-width="2" />
+    <!-- Microchip Icon -->
+    <g transform="translate(24, 28)" stroke="#fbbf24" stroke-width="1.6" fill="none" filter="url(#softGlow)">
+      <rect x="6" y="6" width="16" height="16" rx="2" />
+      <rect x="10" y="10" width="8" height="8" fill="#10b981" fill-opacity="0.4" />
+      <line x1="10" y1="1" x2="10" y2="6" /><line x1="14" y1="1" x2="14" y2="6" /><line x1="18" y1="1" x2="18" y2="6" />
+      <line x1="10" y1="22" x2="10" y2="27" /><line x1="14" y1="22" x2="14" y2="27" /><line x1="18" y1="22" x2="18" y2="27" />
+      <line x1="1" y1="10" x2="6" y2="10" /><line x1="1" y1="14" x2="6" y2="14" /><line x1="1" y1="18" x2="6" y2="18" />
+      <line x1="22" y1="10" x2="27" y2="10" /><line x1="22" y1="14" x2="27" y2="14" /><line x1="22" y1="18" x2="27" y2="18" />
+    </g>
+    <text x="64" y="49" font-family="'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">Hardware &amp; IoT</text>
+
+    <g font-family="'Segoe UI', Arial, sans-serif" font-size="14.5" fill="#cbd5e1">
+      <text x="24" y="96">•  ESP32, ESP8266, Arduino IDE, Blynk</text>
+      <text x="24" y="128">•  Smart Home Automation &amp; Embedded</text>
+      <text x="38" y="148">Systems</text>
+      <text x="24" y="182">•  10-Hour Projectathon 3rd</text>
+      <text x="38" y="202">Place Winner</text>
+    </g>
+
+    <!-- Mini Circuit Chip Illustration -->
+    <g transform="translate(282, 162)" stroke="#10b981" stroke-width="1.8" fill="none" filter="url(#softGlow)">
+      <rect x="20" y="20" width="28" height="28" rx="4" fill="#064e3b" fill-opacity="0.5" />
+      <rect x="28" y="28" width="12" height="12" rx="2" stroke="#fbbf24" />
+      <!-- Traces & Nodes -->
+      <path d="M 28,20 L 28,8 L 16,8" /><circle cx="13" cy="8" r="2.5" fill="#10b981" />
+      <path d="M 40,20 L 40,6 L 54,6" /><circle cx="57" cy="6" r="2.5" fill="#fbbf24" />
+      <path d="M 28,48 L 28,60 L 14,60" /><circle cx="11" cy="60" r="2.5" fill="#fbbf24" />
+      <path d="M 40,48 L 40,62 L 56,62" /><circle cx="59" cy="62" r="2.5" fill="#10b981" />
+      <path d="M 20,34 L 6,34" /><circle cx="3" cy="34" r="2.5" fill="#10b981" />
+      <path d="M 48,34 L 62,34" /><circle cx="65" cy="34" r="2.5" fill="#10b981" />
+    </g>
+  </g>
+</svg>
