@@ -1,6 +1,5 @@
-<!-- 1. Emerald-to-Gold Geometric Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=shark&color=0:047857,50:10b981,100:d97706&height=200&section=header&text=Tanishk%20Verma&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=B.Tech%20CSE%20(3rd%20Year)%20%7C%20Data%20Scientist%20%26%20Full-Stack%20Developer%20%7C%20IoT%20Builder&descAlignY=60&descSize=16" width="100%" />
+  <img src="./banner.svg" width="100%" alt="Tanishk Verma Banner" />
 </p>
 
 <!-- 2. Info & Social Badges -->
@@ -63,9 +62,7 @@
     </td>
     <td width="55%" align="center" valign="middle">
       <h4>📈 Tanishk's GitHub Stats</h4>
-      <img src="https://github-readme-stats.vercel.app/api?username=tanishk1199&show_icons=true&bg_color=0d1117&title_color=10b981&icon_color=f59e0b&text_color=e6edf3&border_color=30363d&hide_border=false" width="100%" />
-      <br />
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tanishk1199&layout=compact&bg_color=0d1117&title_color=10b981&text_color=e6edf3&border_color=30363d&hide_border=false" width="100%" />
+     <img src="https://streak-stats.demolab.com?user=tanishk1199&theme=dark&background=0d1117&border=30363d&ring=10b981&fire=f59e0b&currStreakLabel=10b981" width="100%" alt="GitHub Streak" />
     </td>
   </tr>
 </table>
