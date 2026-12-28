@@ -13,7 +13,7 @@
       </ul>
     </td>
     <td width="42%" align="center">
-      <img src="./globe.svg" width="320" alt="Rotating Green Globe - Tanishk Verma" />
+      <img src="./globe.svg?v=2" width="320" alt="Rotating Green Globe - Tanishk Verma" />
     </td>
   </tr>
 </table>
