@@ -1,13 +1,23 @@
-# Hi, I'm Tanishk Verma 👋
+<table>
+  <tr>
+    <td width="58%">
+      <h3>Hi, I'm Tanishk Verma 👋</h3>
+      <p><b>B.Tech CSE (3rd Year) | Aspiring Data Scientist & Full-Stack Developer</b></p>
+      <p>Bridging smart hardware and intelligent software through practical, data-driven solutions.</p>
+      <ul>
+        <li>🎓 B.Tech CSE at <b>Arya College of Engineering & IT, Jaipur</b></li>
+        <li>💻 Focused on <code>Data Science</code> <code>Machine Learning</code> <code>Full-Stack</code></li>
+        <li>🛠️ Building with <code>Python</code> <code>Java</code> <code>SQL</code> <code>Flutter</code> <code>FastAPI</code> <code>Supabase</code> <code>ESP32 IoT</code></li>
+        <li>🏆 <b>3rd Position</b> – 10-Hour Projectathon | <b>NPTEL (IIT Kanpur)</b> DSA Certified</li>
+        <li>📫 Reach me on <a href="https://www.linkedin.com/in/tanishk-verma-632">LinkedIn</a></li>
+      </ul>
+    </td>
+    <td width="42%" align="center">
+      <img src="./globe.svg" width="320" alt="Rotating Green Globe - Tanishk Verma" />
+    </td>
+  </tr>
+</table>
 
-**B.Tech CSE (3rd Year) | Aspiring Data Scientist & Full-Stack Developer**  
-Bridging smart hardware and intelligent software through practical, data-driven solutions.
-
-- 🎓 Pursuing B.Tech in Computer Science & Engineering at **Arya College of Engineering & IT, Jaipur**
-- 💻 Focused on **Data Science, Machine Learning, and Full-Stack Development**
-- 🛠️ Building end-to-end projects across **Python, Java, SQL, Flutter, FastAPI, Supabase & ESP32 IoT**
-- 🏆 **3rd Position** — 10-Hour Projectathon | **NPTEL (IIT Kanpur)** DSA Certified
-- 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/tanishk-verma99/)
 
 ---
 
