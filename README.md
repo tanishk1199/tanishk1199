@@ -1,13 +1,8 @@
 <p align="center">
-  <img src="./banner.svg" width="100%" alt="Tanishk Verma Banner" />
+  <img src="./banner.svg?v=2" width="100%" alt="Tanishk Verma Banner" />
 </p>
 
-<!-- 2. Info & Social Badges -->
-<p align="center">
-  <img src="https://img.shields.io/badge/Jaipur%2C%20India-161b22?style=flat-square&logo=googlemaps&logoColor=10b981" />
-  <img src="https://img.shields.io/badge/3rd%20Place%20Projectathon-161b22?style=flat-square&logo=trophy&logoColor=f59e0b" />
-  <img src="https://img.shields.io/badge/NPTEL%20DSA%20Certified-161b22?style=flat-square&logo=googlescholar&logoColor=10b981" />
-</p>
+>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/tanishk-verma-632">
@@ -21,35 +16,9 @@
 
 ---
 
-<!-- 3. 3-Column Bento Focus Grid -->
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3>📊 Data Science & ML</h3>
-      <ul>
-        <li><code>Python</code> <code>Pandas</code> <code>NumPy</code> <code>Scikit-Learn</code></li>
-        <li>Exploratory Data Analysis & Predictive Modeling</li>
-        <li>SQL, Data Pipelines & Statistical Analytics</li>
-      </ul>
-    </td>
-    <td width="33%" valign="top">
-      <h3>💻 Full-Stack Dev</h3>
-      <ul>
-        <li><code>Java</code> <code>Spring Boot</code> <code>FastAPI</code> <code>Supabase</code></li>
-        <li><code>Flutter</code> <code>React</code> Web & Mobile Apps</li>
-        <li>Built <b>Snap Inspect</b> & <b>AI Student Attendance App</b></li>
-      </ul>
-    </td>
-    <td width="33%" valign="top">
-      <h3>🔌 Hardware & IoT</h3>
-      <ul>
-        <li><code>ESP32</code> <code>ESP8266</code> <code>Arduino IDE</code> <code>Blynk</code></li>
-        <li>Smart Home Automation & Embedded Systems</li>
-        <li><b>3rd Position</b> – 10-Hour Projectathon</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="./cards.svg" width="100%" alt="Data Science, Full-Stack & IoT Focus Cards" />
+</p>
 
 <br />
 
