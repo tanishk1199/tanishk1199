@@ -1,34 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280">
   <defs>
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#059669" />
-      <stop offset="50%" stop-color="#064e3b" />
-      <stop offset="100%" stop-color="#d97706" />
+    <linearGradient id="baseBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#047857" />
+      <stop offset="45%" stop-color="#0d1f1a" />
+      <stop offset="55%" stop-color="#1c1910" />
+      <stop offset="100%" stop-color="#b45309" />
     </linearGradient>
-    <linearGradient id="poly1" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#10b981" stop-opacity="0.45" />
-      <stop offset="100%" stop-color="#047857" stop-opacity="0.1" />
-    </linearGradient>
-    <linearGradient id="poly2" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.4" />
-      <stop offset="100%" stop-color="#b45309" stop-opacity="0.1" />
-    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
   </defs>
 
-  <rect width="1200" height="260" rx="16" fill="url(#bgGrad)" />
+  <clipPath id="roundClip">
+    <rect width="1200" height="280" rx="16" />
+  </clipPath>
 
-  <!-- Geometric low-poly facets -->
-  <polygon points="0,0 280,0 140,140 0,260" fill="url(#poly1)" />
-  <polygon points="280,0 520,0 350,180 140,140" fill="#065f46" fill-opacity="0.35" />
-  <polygon points="0,260 140,140 350,180 220,260" fill="#047857" fill-opacity="0.4" />
-  <polygon points="920,0 1200,0 1200,260 1040,130" fill="url(#poly2)" />
-  <polygon points="750,0 920,0 1040,130 840,260" fill="#92400e" fill-opacity="0.3" />
-  <polygon points="840,260 1040,130 1200,260" fill="#f59e0b" fill-opacity="0.25" />
+  <g clip-path="url(#roundClip)">
+    <rect width="1200" height="280" fill="url(#baseBg)" />
 
-  <!-- Subtle dark vignette for text readability -->
-  <rect width="1200" height="260" rx="16" fill="#0d1117" fill-opacity="0.35" />
+    <!-- Left Emerald Crystal Facets -->
+    <g stroke="#34d399" stroke-opacity="0.22" stroke-width="1">
+      <polygon points="0,0 160,0 90,120 0,90" fill="#10b981" fill-opacity="0.7" />
+      <polygon points="160,0 320,0 220,100 90,120" fill="#059669" fill-opacity="0.6" />
+      <polygon points="0,90 90,120 140,220 0,280" fill="#047857" fill-opacity="0.8" />
+      <polygon points="90,120 220,100 260,210 140,220" fill="#34d399" fill-opacity="0.35" />
+      <polygon points="220,100 320,0 440,80 340,170" fill="#065f46" fill-opacity="0.5" />
+      <polygon points="0,280 140,220 260,210 210,280" fill="#10b981" fill-opacity="0.5" />
+      <polygon points="260,210 340,170 430,280 210,280" fill="#064e3b" fill-opacity="0.6" />
+      <polygon points="320,0 490,0 440,80" fill="#047857" fill-opacity="0.3" />
+    </g>
 
-  <!-- Text -->
-  <text x="600" y="125" font-family="'Segoe UI', Arial, sans-serif" font-size="64" font-weight="800" fill="#ffffff" text-anchor="middle" letter-spacing="2">Tanishk Verma</text>
-  <text x="600" y="172" font-family="'Segoe UI', Arial, sans-serif" font-size="22" font-weight="500" fill="#e2e8f0" text-anchor="middle" letter-spacing="1">B.Tech CSE (3rd Year)  |  Aspiring Data Scientist &amp; Full-Stack Developer  |  IoT Builder</text>
+    <!-- Right Gold Crystal Facets -->
+    <g stroke="#fbbf24" stroke-opacity="0.25" stroke-width="1">
+      <polygon points="1200,0 1040,0 1110,120 1200,90" fill="#f59e0b" fill-opacity="0.75" />
+      <polygon points="1040,0 880,0 980,100 1110,120" fill="#d97706" fill-opacity="0.65" />
+      <polygon points="1200,90 1110,120 1060,220 1200,280" fill="#b45309" fill-opacity="0.8" />
+      <polygon points="1110,120 980,100 940,210 1060,220" fill="#fbbf24" fill-opacity="0.4" />
+      <polygon points="980,100 880,0 760,80 860,170" fill="#92400e" fill-opacity="0.5" />
+      <polygon points="1200,280 1060,220 940,210 990,280" fill="#f59e0b" fill-opacity="0.55" />
+      <polygon points="940,210 860,170 770,280 990,280" fill="#78350f" fill-opacity="0.6" />
+      <polygon points="880,0 710,0 760,80" fill="#b45309" fill-opacity="0.3" />
+    </g>
+
+    <!-- Center Vignette for Crisp Text -->
+    <rect width="1200" height="280" fill="#0d1117" fill-opacity="0.32" />
+
+    <!-- Name & Subtitle -->
+    <text x="600" y="108" font-family="'Segoe UI', Arial, sans-serif" font-size="60" font-weight="800" fill="#ffffff" text-anchor="middle" letter-spacing="1.5" filter="url(#glow)">Tanishk Verma</text>
+    <text x="600" y="154" font-family="'Segoe UI', Arial, sans-serif" font-size="21" font-weight="500" fill="#e2e8f0" text-anchor="middle">B.Tech CSE (3rd Year)  |  Aspiring Data Scientist &amp; Full-Stack Developer  |  IoT Builder</text>
+
+    <!-- 3 Translucent Pill Badges Inside Banner -->
+    <g font-family="'Segoe UI', Arial, sans-serif" font-size="14" fill="#cbd5e1" text-anchor="middle">
+      <rect x="330" y="185" width="130" height="34" rx="8" fill="#0d1117" fill-opacity="0.55" stroke="#ffffff" stroke-opacity="0.18" />
+      <text x="395" y="207">Jaipur, India</text>
+
+      <rect x="476" y="185" width="208" height="34" rx="8" fill="#0d1117" fill-opacity="0.55" stroke="#ffffff" stroke-opacity="0.18" />
+      <text x="580" y="207">3rd Place Projectathon</text>
+
+      <rect x="700" y="185" width="175" height="34" rx="8" fill="#0d1117" fill-opacity="0.55" stroke="#ffffff" stroke-opacity="0.18" />
+      <text x="787" y="207">NPTEL DSA Certified</text>
+    </g>
+  </g>
 </svg>
