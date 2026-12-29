@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.svg?v=3" width="100%" alt="Tanishk Verma Banner" />
+  <img src="./banner.svg?v=4" width="100%" alt="Tanishk Verma Banner" />
 </p>
 
 >
