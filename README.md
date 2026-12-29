@@ -77,9 +77,4 @@
 | **Vehicle Parking Management System** | Automated vehicle entry/exit tracking, slot availability, and billing system with relational database storage. | `C++` `SQL` |
 | **Smart Home Automation System** | Wi-Fi-enabled home appliance control prototype bridging relay hardware with real-time mobile/cloud controls. | `ESP8266/ESP32` `Blynk IoT` `Arduino C++` |
 
----
 
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=tanishk1199&show_icons=true&theme=github_dark&title_color=3ECF8E&icon_color=3ECF8E&border_color=30363D" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tanishk1199&layout=compact&theme=github_dark&title_color=3ECF8E&border_color=30363D" height="165" />
-</p>
