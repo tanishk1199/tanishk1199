@@ -79,8 +79,6 @@
 
 ---
 
-### 📊 GitHub Stats
-
 <p align="left">
   <img src="https://github-readme-stats.vercel.app/api?username=tanishk1199&show_icons=true&theme=github_dark&title_color=3ECF8E&icon_color=3ECF8E&border_color=30363D" height="165" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tanishk1199&layout=compact&theme=github_dark&title_color=3ECF8E&border_color=30363D" height="165" />
