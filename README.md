@@ -1,8 +1,6 @@
 <p align="center">
-  <img src="./banner.svg?v=4" width="100%" alt="Tanishk Verma Banner" />
+  <img src="https://raw.githubusercontent.com/tanishk1199/tanishk1199/main/banner.svg?v=4" width="100%" alt="Tanishk Verma Banner" />
 </p>
-
->
 
 <p align="center">
   <a href="https://www.linkedin.com/in/tanishk-verma-632">
